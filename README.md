@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0454-4sum-ii) |
 | [0554-brick-wall](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0554-brick-wall) |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
 | [1512-number-of-good-pairs](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/1512-number-of-good-pairs) |
 ## Dynamic Programming
 |  |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0347-top-k-frequent-elements) |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
 ## Sorting
 |  |
 | ------- |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0347-top-k-frequent-elements) |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -125,10 +128,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0347-top-k-frequent-elements) |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0347-top-k-frequent-elements) |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
 ## Quickselect
 |  |
 | ------- |
@@ -214,4 +219,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0075-sort-colors) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
