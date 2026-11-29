@@ -22,12 +22,8 @@ class Solution:
                     res.append(r[j])
                     j+=1
                     
-            while i < len(l) :
-                res.append(l[i])
-                i+=1
-            while j < len(r) :
-                res.append(r[j])
-                j+=1
+            res.extend(l[i:])
+            res.extend(r[j:])
                 
             return res 
 
