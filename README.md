@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0035-search-insert-position) |
 | [0049-group-anagrams](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0189-rotate-array) |
@@ -231,4 +232,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0912-sort-an-array) |
+## Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0084-largest-rectangle-in-histogram) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0084-largest-rectangle-in-histogram) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
