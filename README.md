@@ -244,4 +244,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0084-largest-rectangle-in-histogram) |
+## Database
+|  |
+| ------- |
+| [0178-rank-scores](https://github.com/nipunjoisa/leetcode_dsa_python/tree/master/0178-rank-scores) |
 <!---LeetCode Topics End-->
